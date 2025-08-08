@@ -1,0 +1,66 @@
+:root{
+    --cor-fundo: #000900 ;
+    --cor-principal: #000000 ;
+    --cor-secundaria: #000000; 
+    --cor-destaque: #00e804;
+    --cor-texto: #D7F9FF;
+
+
+
+}
+
+body {
+    background-image: url('Digital_rain_animation_small_letters_clear.gif');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    height: 100vh;
+    margin: 0;
+    background-color: var(--cor-fundo);
+
+color: var(--cor-texto);
+
+display: flex;
+
+justify-content: center;
+
+align-items: center;
+
+min-height: 100vh;
+}
+.gif-background-container {
+    background-image: url('Digital_rain_animation_small_letters_clear.gif'); /* Replace with your GIF path */
+    background-size: cover; /* Scales the GIF to cover the entire element */
+    background-repeat: no-repeat; /* Prevents the GIF from repeating */
+    background-position: center center; /* Centers the GIF */
+    height: 20vh; /* Make the container take full viewport height */
+    width: 20%; /* Make the container take full viewport width */
+}
+
+
+
+.caixa-principal{
+    background-color: var(--cor-principal);
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+    padding: 20px;
+}
+
+h1{
+    color: var(--cor-destaque);
+}
+
+button {
+    background-color: var(--cor-secundaria);
+    color: var(--cor-texto);
+    border: none;
+    border-radius: 15px;
+    padding: 15px;
+    transition: background-color 0.3s;
+}
+
+button:hover{
+    background-color: var(--cor-destaque);
+    color: var(--cor-principal);
+}
